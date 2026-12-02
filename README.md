@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/coder-armed8235/DSA-Questions/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/coder-armed8235/DSA-Questions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0162-find-peak-element](https://github.com/coder-armed8235/DSA-Questions/tree/master/0162-find-peak-element) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/coder-armed8235/DSA-Questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/coder-armed8235/DSA-Questions/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/coder-armed8235/DSA-Questions/tree/master/0300-longest-increasing-subsequence) |
 | [0455-assign-cookies](https://github.com/coder-armed8235/DSA-Questions/tree/master/0455-assign-cookies) |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0162-find-peak-element](https://github.com/coder-armed8235/DSA-Questions/tree/master/0162-find-peak-element) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/coder-armed8235/DSA-Questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/coder-armed8235/DSA-Questions/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/coder-armed8235/DSA-Questions/tree/master/0300-longest-increasing-subsequence) |
 ## Dynamic Programming
@@ -40,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/coder-armed8235/DSA-Questions/tree/master/0075-sort-colors) |
 | [0086-partition-list](https://github.com/coder-armed8235/DSA-Questions/tree/master/0086-partition-list) |
 | [0148-sort-list](https://github.com/coder-armed8235/DSA-Questions/tree/master/0148-sort-list) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/coder-armed8235/DSA-Questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0344-reverse-string](https://github.com/coder-armed8235/DSA-Questions/tree/master/0344-reverse-string) |
 | [0455-assign-cookies](https://github.com/coder-armed8235/DSA-Questions/tree/master/0455-assign-cookies) |
 | [0832-flipping-an-image](https://github.com/coder-armed8235/DSA-Questions/tree/master/0832-flipping-an-image) |
