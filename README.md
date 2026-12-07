@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/coder-armed8235/DSA-Questions/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/coder-armed8235/DSA-Questions/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/coder-armed8235/DSA-Questions/tree/master/0326-power-of-three) |
+| [2119-a-number-after-a-double-reversal](https://github.com/coder-armed8235/DSA-Questions/tree/master/2119-a-number-after-a-double-reversal) |
 ## Recursion
 |  |
 | ------- |
