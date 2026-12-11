@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/coder-armed8235/DSA-Questions/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/coder-armed8235/DSA-Questions/tree/master/0300-longest-increasing-subsequence) |
 | [0455-assign-cookies](https://github.com/coder-armed8235/DSA-Questions/tree/master/0455-assign-cookies) |
+| [0739-daily-temperatures](https://github.com/coder-armed8235/DSA-Questions/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/coder-armed8235/DSA-Questions/tree/master/0746-min-cost-climbing-stairs) |
 | [0832-flipping-an-image](https://github.com/coder-armed8235/DSA-Questions/tree/master/0832-flipping-an-image) |
 | [0997-find-the-town-judge](https://github.com/coder-armed8235/DSA-Questions/tree/master/0997-find-the-town-judge) |
@@ -142,4 +143,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/coder-armed8235/DSA-Questions/tree/master/0128-longest-consecutive-sequence) |
+## Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/coder-armed8235/DSA-Questions/tree/master/0739-daily-temperatures) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/coder-armed8235/DSA-Questions/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
